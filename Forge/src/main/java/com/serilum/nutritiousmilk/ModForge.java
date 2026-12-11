@@ -1,7 +1,7 @@
 package com.serilum.nutritiousmilk;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.nutritiousmilk.forge.config.IntegrateForgeConfig;
 import com.serilum.nutritiousmilk.forge.events.ForgeMilkEvent;
 import com.serilum.nutritiousmilk.util.Reference;
