@@ -6,7 +6,7 @@ logoFile="icon.png"
 
 [[mods]]
 modId="nutritiousmilk"
-version="3.6"
+version="3.7"
 displayName="Nutritious Milk"
 displayURL="https://serilum.com/mod/nutritious-milk"
 authors="Serilum"
@@ -22,7 +22,7 @@ If you would like to contribute too, check out https://serilum.com/donate Apprec
 [[dependencies.nutritiousmilk]]
     modId="collective"
     mandatory=true
-    versionRange="[9.2,)"
+    versionRange="[9.3,)"
     ordering="NONE"
     side="BOTH"
 

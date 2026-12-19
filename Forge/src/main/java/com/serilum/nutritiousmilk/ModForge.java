@@ -3,7 +3,6 @@ package com.serilum.nutritiousmilk;
 import com.serilum.collective.check.RegisterMod;
 import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.nutritiousmilk.forge.config.IntegrateForgeConfig;
-import com.serilum.nutritiousmilk.forge.events.ForgeMilkEvent;
 import com.serilum.nutritiousmilk.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;
 import net.minecraftforge.fml.common.Mod;
@@ -30,7 +29,7 @@ public class ModForge {
 	}
 
 	private void loadComplete(final FMLLoadCompleteEvent event) {
-		ForgeMilkEvent.registerEventsInBus();
+
 	}
 
 	private static void setGlobalConstants() {
